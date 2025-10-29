@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "task-manager-reactnative",
-    "slug": "task-manager-reactnative",
+    "name": "task-manager-reactn",
+    "slug": "task-manager-react",
     "version": "1.0.0",
     "assetBundlePatterns": ["**/*"]
   }
